@@ -22,6 +22,7 @@
     for (var k in COMMON) r[k] = COMMON[k];
     for (var j in o) r[j] = o[j];
     r.slug = "zman-" + r.id; // slug de la table `products` (Supabase)
+    r.trackingId = String(r.wooProductId ?? r.slug);
     return r;
   }
 
@@ -108,30 +109,30 @@
       ],
     }),
     p({
-      id: "beige",
-      colorLabel: "Beige doré",
-      name: "Sac Z’man – Velours Beige Brodé Doré",
-      formLabel: "Beige Lumineux Brodé",
-      url: "https://maisonsabra.ma/product/sac-zman-velours-beige-brode-dore/",
-      wooProductId: 1353,
+      id: "noir-or",
+      colorLabel: "Noir & or",
+      name: "Sac Z’man – Velours noir et or",
+      formLabel: "Velours noir et or",
+      url: "/zmancollection/lp/?model=noir-or",
       sku: null,
       referencePrice: 949,
-      tagline: "La douceur des tons naturels.",
+      tagline: "Des éclats d’or sur un velours noir.",
       blurb:
-        "Velours beige brodé de fils dorés, pour une lumière douce. Forme arrondie et généreuse, chaîne dorée légère, fermeture métallique dorée.",
+        "Des motifs dorés irréguliers parcourent le velours noir. Un fermoir métallique et une chaîne à maillons dorés complètent le sac.",
       officialDescription:
-        "Élégance subtile et lumière naturelle : ce sac en velours beige brodé d’or est l’allié raffiné des tenues de cérémonie ou des soirées chics.",
-      materials: "Velours brodé, métal doré",
-      color: "Beige avec broderies dorées",
-      lining: "Tissu intérieur noir ou assorti",
-      carry: "À l’épaule ou à la main, avec la chaîne dorée légère détachable",
-      thumb: "/assets/beige-2.webp",
+        "Sac de soirée en velours noir à motifs dorés, avec un fermoir métallique doré et une doublure beige à poche intérieure.",
+      materials: "Velours et métal doré",
+      color: "Noir et or",
+      lining: "Doublure beige avec poche intérieure",
+      carry: "À la main ou à l’épaule avec la chaîne dorée",
+      thumb: "/assets/noir-or-thumb.webp",
       images: [
-        { src: "/assets/products/beige-1.webp", w: 1024, h: 1012, alt: "Sac Z’man beige en velours brodé de fils dorés — gros plans : fermoir doré vintage, velours brodé, chaîne dorée" },
-        { src: "/assets/products/beige-2.webp", w: 1024, h: 1012, alt: "Sac Z’man beige en velours brodé de fils dorés — ouvert, vue du dessus, intérieur doublé" },
-        { src: "/assets/products/beige-3.webp", w: 1024, h: 1012, alt: "Sac Z’man beige en velours brodé de fils dorés — porté avec un caftan en velours beige brodé" },
-        { src: "/assets/products/beige-4.webp", w: 1024, h: 1012, alt: "Sac Z’man beige en velours brodé de fils dorés — vue de face, visuel Maison Sabra" },
-        { src: "/assets/products/beige-5.webp", w: 1024, h: 1012, alt: "Sac Z’man beige en velours brodé de fils dorés — vue de trois quarts, chaîne dorée" },
+        { src: "/assets/products/noir-or-1.webp", w: 1024, h: 1008, alt: "Sac Z’man noir et doré de face avec sa chaîne dorée" },
+        { src: "/assets/products/noir-or-2.webp", w: 1024, h: 1008, alt: "Sac Z’man noir et doré de trois quarts" },
+        { src: "/assets/products/noir-or-3.webp", w: 1024, h: 1008, alt: "Sac Z’man noir et doré ouvert, avec sa doublure beige et sa poche intérieure" },
+        { src: "/assets/products/noir-or-4.webp", w: 1024, h: 1008, alt: "Sac Z’man noir et doré en détail, avec son fermoir, son velours et sa chaîne" },
+        { src: "/assets/products/noir-or-5.webp", w: 1024, h: 1008, alt: "Sac Z’man noir et doré de face sur le visuel Maison Sabra" },
+        { src: "/assets/products/noir-or-6.webp", w: 1024, h: 1008, alt: "Sac Z’man noir et doré porté avec un caftan noir à broderies dorées" },
       ],
     }),
     p({

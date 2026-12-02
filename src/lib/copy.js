@@ -46,9 +46,9 @@ export function productJsonLd(origin) {
   return {
     "@context": "https://schema.org",
     "@graph": P.map((p) => ({
-      "@type": "Product", name: p.name, url: p.url, brand: { "@type": "Brand", name: p.brand }, color: p.color, material: p.materials,
+      "@type": "Product", name: p.name, url: abs(p.url), brand: { "@type": "Brand", name: p.brand }, color: p.color, material: p.materials,
       description: p.officialDescription, image: p.images.map((i) => abs(i.src)),
-      offers: { "@type": "Offer", price: String(p.price), priceCurrency: C.currency, url: p.url },
+      offers: { "@type": "Offer", price: String(p.price), priceCurrency: C.currency, url: abs(p.url) },
     })),
   };
 }

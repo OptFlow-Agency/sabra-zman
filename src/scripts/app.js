@@ -45,11 +45,11 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
     $$(".js-price").forEach(function (e) { e.innerHTML = money(m.price); });
     if (changed) {
       // ViewContent n'est émis qu'UNE fois à l'arrivée (voir init) : changer de coloris ne gonfle pas ce compteur.
-      A.track("SelectVariant", { content_ids: [String(m.wooProductId)], content_name: m.name, content_type: "product", value: m.price, currency: C.currency }, { custom: true });
+      A.track("SelectVariant", { content_ids: [m.trackingId], content_name: m.name, content_type: "product", value: m.price, currency: C.currency }, { custom: true });
     }
     if (opts.scroll) document.getElementById(opts.scroll).scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
   }
-  function content(m, qty) { return { content_ids: [String(m.wooProductId)], content_name: m.name, content_type: "product", value: m.price * qty, currency: C.currency }; }
+  function content(m, qty) { return { content_ids: [m.trackingId], content_name: m.name, content_type: "product", value: m.price * qty, currency: C.currency }; }
 
   /* ---------- 2. Hero : galerie + infos ---------- */
   function renderHero(m) {
@@ -277,7 +277,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
   function alertBox(html) { var a = $("#form-alert"); a.innerHTML = html; a.hidden = !html; if (html) a.focus(); }
   function trackItems(t) {
     var ps = selectedProducts();
-    return { content_ids: ps.map(function (p) { return String(p.wooProductId); }), content_type: "product", value: t.total, currency: C.currency, num_items: t.quantity };
+    return { content_ids: ps.map(function (p) { return p.trackingId; }), content_type: "product", value: t.total, currency: C.currency, num_items: t.quantity };
   }
 
   function startCheckoutOnce() {
@@ -381,7 +381,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
       // Empreintes SHA-256 (jamais les données en clair) conservées pour l'API Conversions : Lead maintenant, Purchase plus tard.
       A.hashUser(cust).then(function (u) {
         s.mUser = u; saveSession();
-        A.track("Lead", { content_ids: s.bags.map(function (id) { return String(byId(id).wooProductId); }), content_name: s.offerTitle, content_type: "product", value: ft.total, currency: C.currency, num_items: s.bags.length }, { user: u });
+        A.track("Lead", { content_ids: s.bags.map(function (id) { return byId(id).trackingId; }), content_name: s.offerTitle, content_type: "product", value: ft.total, currency: C.currency, num_items: s.bags.length }, { user: u });
         go("thanks");
       });
     }).catch(function (e) {
@@ -406,7 +406,11 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
   var priceOf = function (id) { return byId(id).price; };
   var nb = function (s) { return String(s).replace(/ /g, " "); };
 
-  function loadSession() { try { var j = sessionStorage.getItem(SKEY); if (j) return JSON.parse(j); } catch (e) {} return memSession; }
+  function loadSession() { try { var j = sessionStorage.getItem(SKEY); if (j) {
+      const saved = JSON.parse(j);
+      if (saved.bags?.includes("beige") || saved.upsell?.secondId === "beige") { clearSession(); return null; }
+      return saved;
+    } } catch (e) {} return memSession; }
   function saveSession() { memSession = session; try { sessionStorage.setItem(SKEY, JSON.stringify(session)); } catch (e) {} }
   function clearSession() { session = null; memSession = null; try { sessionStorage.removeItem(SKEY); } catch (e) {} }
   /* Événements propres au parcours post-commande : jamais de donnée personnelle, rien en mode démonstration. */
@@ -582,7 +586,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
       btn.removeAttribute("aria-busy"); btn.disabled = false; renderUpsellSummary();
       finalError(/code de l’offre/.test(msg) ? "Cette offre exclusive n’est pas disponible pour le moment. Votre commande initiale est conservée : cliquez sur « Non merci » pour la confirmer." : msg);
     });
-    trackFlow("UpsellAccepted", { content_ids: [String(p.wooProductId)], value: t.secondNet, currency: C.currency });
+    trackFlow("UpsellAccepted", { content_ids: [p.trackingId], value: t.secondNet, currency: C.currency });
   }
 
   function declineUpsell() {
@@ -647,7 +651,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
         // PURCHASE : la cliente a rempli le formulaire, il a été accepté, et elle atteint la page de remerciement.
         // Une seule fois par commande ; montant final (upsell inclus) ; aucune donnée personnelle ; eventID déterministe (déduplication CAPI).
         var pid = "purchase-" + s.clientOrderId;
-        A.track("Purchase", { content_ids: s.bags.map(function (id) { return String(byId(id).wooProductId); }), content_type: "product", num_items: s.bags.length, value: ft.total, currency: C.currency }, { eventId: pid, user: s.mUser });
+        A.track("Purchase", { content_ids: s.bags.map(function (id) { return byId(id).trackingId; }), content_type: "product", num_items: s.bags.length, value: ft.total, currency: C.currency }, { eventId: pid, user: s.mUser });
       }
     }
     try { $("#ty-title").focus({ preventScroll: true }); } catch (e) {}
@@ -749,6 +753,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
   function init() {
     [applyStatic, initSwatches, initColorCards, initOffer, renderTestimonials, initGallery, initForm, initSticky, initReels, initMoments, initViews].forEach(safe);
     var q = new URLSearchParams(location.search).get("model");
+    if (q === "beige") q = "noir-or";
     var start = q && byId(q) ? q : "rouge";
     state.modelId = ""; // force rendu initial
     A.init(); A.track("PageView"); // le Pixel doit être chargé AVANT tout événement
