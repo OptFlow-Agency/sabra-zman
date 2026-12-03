@@ -21,7 +21,7 @@ node tests/logic.test.js
 
 Le formulaire appelle la fonction SQL `place_order` de la base Maison Sabra (celle du tableau de bord admin) :
 `p_first_name, p_last_name, p_phone, p_address, p_city, p_items [{slug, qty}], p_promo`. Les prix sont recalculés
-côté serveur ; la commande apparaît dans Admin → Commandes (statut `new`). Slugs : `zman-rouge|vert|violet|noir-or|multicolore`.
+côté serveur ; la commande apparaît dans Admin → Commandes (statut `new`). Slugs : `zman-rouge|vert|violet|noir-or|beige`.
 Copier `.env.example` en `.env` et renseigner `PUBLIC_SUPABASE_URL` et `PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
 Sans ces variables : mode démonstration (rien n'est enregistré).
 

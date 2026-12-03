@@ -1,0 +1,492 @@
+{
+  ".vscode/extensions.json": {
+    "mtime": 1792591864.0,
+    "ast_hash": "3adedb22d082dbd1ebb00b75d21403aa",
+    "semantic_hash": ""
+  },
+  ".vscode/launch.json": {
+    "mtime": 1792591864.0,
+    "ast_hash": "60493763dcbc2d109e57da86d997602a",
+    "semantic_hash": ""
+  },
+  "astro.config.mjs": {
+    "mtime": 1792591864.0,
+    "ast_hash": "7fce1873757c6836fb4b7880f219b5ca",
+    "semantic_hash": ""
+  },
+  "docs/05-prompts-images-moments.json": {
+    "mtime": 1792868452.3623028,
+    "ast_hash": "3d791ae65ce029fd513e2a1c0a75af8d",
+    "semantic_hash": ""
+  },
+  "docs/07-gift64-second-item-only.sql": {
+    "mtime": 1792892419.606321,
+    "ast_hash": "1b56def453b10cbc08220936fc649cb0",
+    "semantic_hash": ""
+  },
+  "docs/08-zman-noir-or.sql": {
+    "mtime": 1796249353.1016953,
+    "ast_hash": "419af5bb5f1b980d7b3077f91e499319",
+    "semantic_hash": ""
+  },
+  "docs/09-zman-beige-remplace-multicolore.sql": {
+    "mtime": 1796319507.5214248,
+    "ast_hash": "187551ccacd15adfdec99c4a58e4317b",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1792868366.5644073,
+    "ast_hash": "3c7611425da49026450b9e821bd9b056",
+    "semantic_hash": ""
+  },
+  "server/order-endpoint.js": {
+    "mtime": 1792868452.3612766,
+    "ast_hash": "5bf2064a2fa5fb1fe29a6e58b71d088b",
+    "semantic_hash": ""
+  },
+  "src/components/Closing.astro": {
+    "mtime": 1792868495.564853,
+    "ast_hash": "ebac4b6d8b513850984587281a12a199",
+    "semantic_hash": ""
+  },
+  "src/components/Colors.astro": {
+    "mtime": 1792868495.564467,
+    "ast_hash": "41cfbe9242670d00e35349330a5cf660",
+    "semantic_hash": ""
+  },
+  "src/components/Details.astro": {
+    "mtime": 1792868495.5644002,
+    "ast_hash": "e217e39e18020b919c8d35bec1758c5a",
+    "semantic_hash": ""
+  },
+  "src/components/Faq.astro": {
+    "mtime": 1792868495.5647845,
+    "ast_hash": "4d71351011c0f7d68e81d00e9deec6dd",
+    "semantic_hash": ""
+  },
+  "src/components/Finish.astro": {
+    "mtime": 1796247839.8993518,
+    "ast_hash": "c067369b12491403c498bd4cfbf78381",
+    "semantic_hash": ""
+  },
+  "src/components/Hero.astro": {
+    "mtime": 1792868495.5640981,
+    "ast_hash": "9464d0785d09af784e6e9b734a3a514d",
+    "semantic_hash": ""
+  },
+  "src/components/Moments.astro": {
+    "mtime": 1796247839.8994603,
+    "ast_hash": "61c4f77f58eb96443c21c64071740e75",
+    "semantic_hash": ""
+  },
+  "src/components/OrderForm.astro": {
+    "mtime": 1792870102.4266984,
+    "ast_hash": "171a2b9fd7a485e1c370b23f08a2ac3c",
+    "semantic_hash": ""
+  },
+  "src/components/Reels.astro": {
+    "mtime": 1793051458.264084,
+    "ast_hash": "3312c8375aff8379305932c969871a45",
+    "semantic_hash": ""
+  },
+  "src/components/SiteFooter.astro": {
+    "mtime": 1792868495.5649273,
+    "ast_hash": "e6896ee3bf4ed92773fa3775df9f1fe5",
+    "semantic_hash": ""
+  },
+  "src/components/StickyCta.astro": {
+    "mtime": 1792868495.5650244,
+    "ast_hash": "1294d3cf395229e1865d4be5ae88c296",
+    "semantic_hash": ""
+  },
+  "src/components/Story.astro": {
+    "mtime": 1792868495.5643294,
+    "ast_hash": "45c5192cba15559a184cef78c46802e4",
+    "semantic_hash": ""
+  },
+  "src/components/ThanksView.astro": {
+    "mtime": 1792868495.5652013,
+    "ast_hash": "d5fef49f3febf7829e936aa74bde5943",
+    "semantic_hash": ""
+  },
+  "src/components/UpsellView.astro": {
+    "mtime": 1792868495.5651178,
+    "ast_hash": "54edd77275f36cbbbe8d7e994b8c51d2",
+    "semantic_hash": ""
+  },
+  "src/data/config.js": {
+    "mtime": 1792891520.9830337,
+    "ast_hash": "47bde66c35893066dc634f5121f86c44",
+    "semantic_hash": ""
+  },
+  "src/data/products.js": {
+    "mtime": 1796319683.492346,
+    "ast_hash": "af6957dfd4a1c5e36b70a991c5192ae4",
+    "semantic_hash": ""
+  },
+  "src/layouts/Layout.astro": {
+    "mtime": 1792870102.4265504,
+    "ast_hash": "f6c57e0ff10c1f5d78c5c59e1d6e9529",
+    "semantic_hash": ""
+  },
+  "src/lib/copy.js": {
+    "mtime": 1796249353.0930874,
+    "ast_hash": "ad0a2282aec3c105962355767ff3bae0",
+    "semantic_hash": ""
+  },
+  "src/lib/events.js": {
+    "mtime": 1793050676.6632447,
+    "ast_hash": "5b30160c2cc8b40fdf3ed744ff054c91",
+    "semantic_hash": ""
+  },
+  "src/lib/logic.js": {
+    "mtime": 1792868452.389755,
+    "ast_hash": "6a041ba0c026a44440cd78c10f35ab98",
+    "semantic_hash": ""
+  },
+  "src/lib/supabase.js": {
+    "mtime": 1792874772.9621134,
+    "ast_hash": "6d1bd63a76c6aafde81f840ea200991c",
+    "semantic_hash": ""
+  },
+  "src/pages/index.astro": {
+    "mtime": 1792953633.5127645,
+    "ast_hash": "ca66bb4a69d9645c76e05c888d0adc9a",
+    "semantic_hash": ""
+  },
+  "src/pages/zmancollection/lp.astro": {
+    "mtime": 1792953559.130568,
+    "ast_hash": "583f33451ed52b4546bae5b2906e58cb",
+    "semantic_hash": ""
+  },
+  "src/scripts/app.js": {
+    "mtime": 1796319511.0477738,
+    "ast_hash": "e8ed31ccb7111226a275a94a2a5ae9b1",
+    "semantic_hash": ""
+  },
+  "supabase/functions/meta-capi/index.ts": {
+    "mtime": 1793050651.1063883,
+    "ast_hash": "dbe41dc11994d8e4e4a295f97419aab4",
+    "semantic_hash": ""
+  },
+  "supabase/functions/notify-order/index.ts": {
+    "mtime": 1793200958.0063689,
+    "ast_hash": "3c92ac200689166b083351c53377c688",
+    "semantic_hash": ""
+  },
+  "tests/logic.test.js": {
+    "mtime": 1796319507.5175147,
+    "ast_hash": "f5df5aa833f04f5c5e1b94d00e0af6fa",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1792591864.0,
+    "ast_hash": "1d3613ac08bdda17e2b82251613dbc21",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1792868366.5634394,
+    "ast_hash": "4d944a80d98bf8891d5b10081a86d3e1",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796319507.5195148,
+    "ast_hash": "066ea3b0eeefda5cb017bb69251ab4b7",
+    "semantic_hash": ""
+  },
+  "docs/01-recherche-strategie-architecture.md": {
+    "mtime": 1792868452.3640869,
+    "ast_hash": "f437f397f89168315dd44be5aa1e8bd2",
+    "semantic_hash": ""
+  },
+  "docs/02-copy-fr.md": {
+    "mtime": 1792868452.3630195,
+    "ast_hash": "8f1648292cf9a2d2ce7bdfb940311ba8",
+    "semantic_hash": ""
+  },
+  "docs/03-integration.md": {
+    "mtime": 1792868452.363732,
+    "ast_hash": "79c60bb2a6ba60a55481de4ab571d669",
+    "semantic_hash": ""
+  },
+  "docs/04-qa-launch-and-testing.md": {
+    "mtime": 1792868452.3634257,
+    "ast_hash": "01fe9612165d37ed6440ff112f45f426",
+    "semantic_hash": ""
+  },
+  "docs/06-google-sheets-crm.md": {
+    "mtime": 1793196968.1090033,
+    "ast_hash": "11a14f1bfd6a20dc7fb83ffa720e2750",
+    "semantic_hash": ""
+  },
+  "public/assets/beige-2.webp": {
+    "mtime": 1792868452.3242412,
+    "ast_hash": "b12e0a0d9f6996be57813ddad1614ac0",
+    "semantic_hash": ""
+  },
+  "public/assets/closing-collection-zman.webp": {
+    "mtime": 1792868452.3567224,
+    "ast_hash": "e9167377458a3d11a6d676d421157587",
+    "semantic_hash": ""
+  },
+  "public/assets/finish-multicolore-porte.webp": {
+    "mtime": 1792868452.3582942,
+    "ast_hash": "9c6903e649276908b472f2c637b6ff50",
+    "semantic_hash": ""
+  },
+  "public/assets/logo-ms.webp": {
+    "mtime": 1792868452.355095,
+    "ast_hash": "11b91d2bffe998566bc0f9811fba25dd",
+    "semantic_hash": ""
+  },
+  "public/assets/moments/moment-1.webp": {
+    "mtime": 1792868452.3268125,
+    "ast_hash": "dfe198ea4e602ccdb35d549adf617e2c",
+    "semantic_hash": ""
+  },
+  "public/assets/moments/moment-2.webp": {
+    "mtime": 1792868452.325657,
+    "ast_hash": "9c398a11a13b0f8af75b6f985b8ea4f7",
+    "semantic_hash": ""
+  },
+  "public/assets/moments/moment-3.webp": {
+    "mtime": 1792868452.326288,
+    "ast_hash": "75deec8b1e47981fcee299f7c6265cc3",
+    "semantic_hash": ""
+  },
+  "public/assets/multicolore-1.jpg": {
+    "mtime": 1792868452.3572464,
+    "ast_hash": "4edf05f3804599ae88aa1805c2af9b86",
+    "semantic_hash": ""
+  },
+  "public/assets/noir-or-thumb.webp": {
+    "mtime": 1796247008.063395,
+    "ast_hash": "98d2d94fc5e361f457c85a67b4661b29",
+    "semantic_hash": ""
+  },
+  "public/assets/products/beige-1.webp": {
+    "mtime": 1796319670.6761072,
+    "ast_hash": "19978e5d5395b934455b2fee5420cf40",
+    "semantic_hash": ""
+  },
+  "public/assets/products/beige-2.webp": {
+    "mtime": 1796319671.1737704,
+    "ast_hash": "40590db60a0aedebe14ab87563ff8e6a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/beige-3.webp": {
+    "mtime": 1796319671.7000482,
+    "ast_hash": "16986a689818cf541ee2b7f0feb999ac",
+    "semantic_hash": ""
+  },
+  "public/assets/products/beige-4.webp": {
+    "mtime": 1796319672.2493274,
+    "ast_hash": "3473f7b9aaf63760b1272c25b828f9e9",
+    "semantic_hash": ""
+  },
+  "public/assets/products/beige-5.webp": {
+    "mtime": 1796319672.6599395,
+    "ast_hash": "8304b491e205d8f03910aea1656912ca",
+    "semantic_hash": ""
+  },
+  "public/assets/products/multicolore-1.webp": {
+    "mtime": 1792868452.3374846,
+    "ast_hash": "99b57a355c85e949f6de8dc526967b8b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/multicolore-2.webp": {
+    "mtime": 1792868452.3351033,
+    "ast_hash": "ae291111e14f35e5d360bce05b33d085",
+    "semantic_hash": ""
+  },
+  "public/assets/products/multicolore-3.webp": {
+    "mtime": 1792868452.3346617,
+    "ast_hash": "1aafce00401c68cd94ca399b5a8af4d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/multicolore-4.webp": {
+    "mtime": 1792868452.3312755,
+    "ast_hash": "ab49117f09bccd49d2c050b76c5c1101",
+    "semantic_hash": ""
+  },
+  "public/assets/products/multicolore-5.webp": {
+    "mtime": 1792868452.3286352,
+    "ast_hash": "ede4b317fb49e819e332a9edadfc6a21",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-1.webp": {
+    "mtime": 1796247007.472278,
+    "ast_hash": "42066b097f5424a39c6b3a066aff9399",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-2.webp": {
+    "mtime": 1796247007.5461862,
+    "ast_hash": "52bd0547234298c00b9d2ef15c801342",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-3.webp": {
+    "mtime": 1796247007.6211782,
+    "ast_hash": "9935160bd51c914542253ba083c2a2b6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-4.webp": {
+    "mtime": 1796247007.7034147,
+    "ast_hash": "76a269b5b3cdd3a9dc56359e2f34c61f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-5.webp": {
+    "mtime": 1796247007.7852726,
+    "ast_hash": "2c0c025b1779632d2446ce27b1b4a284",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-6.webp": {
+    "mtime": 1796247007.877008,
+    "ast_hash": "7242af2512ac98d2734ccdd15ff2e2cf",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-7.webp": {
+    "mtime": 1796247007.951935,
+    "ast_hash": "61264bce1cab0ab820f71e5297b7e368",
+    "semantic_hash": ""
+  },
+  "public/assets/products/noir-or-8.webp": {
+    "mtime": 1796247008.0260139,
+    "ast_hash": "a26229f745c0aa653f5ec571f6f2e62f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/rouge-1.webp": {
+    "mtime": 1792868452.3393857,
+    "ast_hash": "7d9cd68e8efe1d17fe9a1b581632eaa6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/rouge-2.webp": {
+    "mtime": 1792868452.3281171,
+    "ast_hash": "27d3222d33e9284936960999eb71b4dc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/rouge-3.webp": {
+    "mtime": 1792868452.3316948,
+    "ast_hash": "861f09e6fd4f98c74c0d8f42fcfd78c0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/rouge-4.webp": {
+    "mtime": 1792868452.3341234,
+    "ast_hash": "7b090677195c3bbf004890c4cd6d0696",
+    "semantic_hash": ""
+  },
+  "public/assets/products/rouge-5.webp": {
+    "mtime": 1792868452.3355796,
+    "ast_hash": "9ef4709c35254049dbfa9996ccbb99a7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/vert-1.webp": {
+    "mtime": 1792868452.3379447,
+    "ast_hash": "d015967d08971d1ae88bf4217ec0e3dd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/vert-2.webp": {
+    "mtime": 1792868452.3307846,
+    "ast_hash": "6781dfcdcd686751633e86ddeb032a6e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/vert-3.webp": {
+    "mtime": 1792868452.329189,
+    "ast_hash": "5337e0814aef8d31026cc1212a314399",
+    "semantic_hash": ""
+  },
+  "public/assets/products/vert-4.webp": {
+    "mtime": 1792868452.3370087,
+    "ast_hash": "f9f4f530a276b467ec03322386134f55",
+    "semantic_hash": ""
+  },
+  "public/assets/products/vert-5.webp": {
+    "mtime": 1792868452.3326645,
+    "ast_hash": "c8b2010e233ed669293b3cef6a8d33a3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/violet-1.webp": {
+    "mtime": 1792868452.338378,
+    "ast_hash": "0ad251b553b3e861a0d4ab4ab33c1296",
+    "semantic_hash": ""
+  },
+  "public/assets/products/violet-2.webp": {
+    "mtime": 1792868452.3297489,
+    "ast_hash": "12fb78cd2c778263a1c3e77e7a4d2388",
+    "semantic_hash": ""
+  },
+  "public/assets/products/violet-3.webp": {
+    "mtime": 1792868452.330338,
+    "ast_hash": "ac380b42c7b4558330e517a1f6899952",
+    "semantic_hash": ""
+  },
+  "public/assets/products/violet-4.webp": {
+    "mtime": 1792868452.333189,
+    "ast_hash": "8cabf265df811032b082bb22a27c5256",
+    "semantic_hash": ""
+  },
+  "public/assets/products/violet-5.webp": {
+    "mtime": 1792868452.3364477,
+    "ast_hash": "428eeda99b1042c3d7afe0875c615445",
+    "semantic_hash": ""
+  },
+  "public/assets/rouge-1.webp": {
+    "mtime": 1792868452.358767,
+    "ast_hash": "3652dd141680deb44eeb868c3def7c39",
+    "semantic_hash": ""
+  },
+  "public/assets/vert-1.webp": {
+    "mtime": 1792868452.357807,
+    "ast_hash": "d61868ed458baaa2db3df9a6da433147",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/zman-deballage-rouge.jpg": {
+    "mtime": 1792868452.3400078,
+    "ast_hash": "4fad42379e924337a3628667f1235d83",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/zman-ugc-1.jpg": {
+    "mtime": 1792868452.3513901,
+    "ast_hash": "a1f851b1181c8d2432ccec6b3a79983f",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/zman-ugc-3.jpg": {
+    "mtime": 1792868452.35063,
+    "ast_hash": "a8c904caa8827a11f997184c58034cbd",
+    "semantic_hash": ""
+  },
+  "public/assets/violet-2.webp": {
+    "mtime": 1792868452.3248327,
+    "ast_hash": "63bc63c4bc00cf00a23569c033a48f99",
+    "semantic_hash": ""
+  },
+  "public/favicon.svg": {
+    "mtime": 1792591864.0,
+    "ast_hash": "8c13f40658976ea1dfb8ba37a8be0e8d",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/zman-deballage-rouge.mp4": {
+    "mtime": 1792868452.353229,
+    "ast_hash": "01ea79c302a42d43033710c0759ac540",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/zman-ugc-1.mp4": {
+    "mtime": 1792868452.3445282,
+    "ast_hash": "a2c08f34290cb50620050454b00950c8",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/zman-ugc-3.mp4": {
+    "mtime": 1792868452.3470852,
+    "ast_hash": "fbc1f4b5db92d6a8b1338aeb4d89cbb2",
+    "semantic_hash": ""
+  },
+  "public/assets/beige-thumb.webp": {
+    "mtime": 1796319683.4749115,
+    "ast_hash": "6a4686eccbbff9a6363d196caa2e7730",
+    "semantic_hash": ""
+  },
+  "public/assets/products/beige-6.webp": {
+    "mtime": 1796319673.0542786,
+    "ast_hash": "5ea7ca1b37322497ec49d13af2cf443c",
+    "semantic_hash": ""
+  }
+}

@@ -408,7 +408,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
 
   function loadSession() { try { var j = sessionStorage.getItem(SKEY); if (j) {
       const saved = JSON.parse(j);
-      if (saved.bags?.includes("beige") || saved.upsell?.secondId === "beige") { clearSession(); return null; }
+      if (saved.bags?.includes("multicolore") || saved.upsell?.secondId === "multicolore") { clearSession(); return null; }
       return saved;
     } } catch (e) {} return memSession; }
   function saveSession() { memSession = session; try { sessionStorage.setItem(SKEY, JSON.stringify(session)); } catch (e) {} }
@@ -753,7 +753,7 @@ import { freeShip, shipFrag, noDot, esc, waHref } from "../lib/copy.js";
   function init() {
     [applyStatic, initSwatches, initColorCards, initOffer, renderTestimonials, initGallery, initForm, initSticky, initReels, initMoments, initViews].forEach(safe);
     var q = new URLSearchParams(location.search).get("model");
-    if (q === "beige") q = "noir-or";
+    if (q === "multicolore") q = "beige";
     var start = q && byId(q) ? q : "rouge";
     state.modelId = ""; // force rendu initial
     A.init(); A.track("PageView"); // le Pixel doit être chargé AVANT tout événement

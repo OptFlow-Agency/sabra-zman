@@ -25,7 +25,7 @@ t("offer totals (Duo = 988 au lieu de 1098)", () => {
   assert.strictEqual(L.computeOrder([549, 549], 150, 0).total, 0); // % borné à 100
 });
 t("validation (offre + couleur par sac)", () => {
-  const ids = ["rouge", "vert", "violet", "noir-or", "multicolore"];
+  const ids = ["rouge", "vert", "violet", "noir-or", "beige"];
   const ok = { fullName: "Salma Alaoui", phone: "06 12 34 56 78", city: "Rabat", address: "12 rue Moulay Ismail, Agdal", offerId: "simple", offerQty: 1, bags: ["rouge"], validIds: ids };
   assert.deepStrictEqual(L.validateOrder(ok), {});
   // Duo : mêmes couleurs ou couleurs différentes = valides
@@ -47,7 +47,7 @@ t("upsell price: 549 + 25% off the 2nd (rounded down) = 960", () => {
   assert.strictEqual(L.computeUpsell(549, 549, 25, 30).total, 990);
 });
 t("upsell never offers the colour already ordered", () => {
-  const all = ["rouge", "vert", "violet", "noir-or", "multicolore"];
+  const all = ["rouge", "vert", "violet", "noir-or", "beige"];
   for (const ordered of all) {
     const c = L.upsellChoices(all, ordered);
     assert.strictEqual(c.length, 4); assert.ok(!c.includes(ordered));
